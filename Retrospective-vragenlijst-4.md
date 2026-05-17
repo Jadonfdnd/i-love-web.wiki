@@ -1,41 +1,61 @@
 * Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 1
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/server.js
 
 * Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
 1
+console.log in server.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/server.js
 
 * Ik kan GET en POST routes aanmaken en request parameters gebruiken 
 1
+GET en POST routes in server.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/server.js
 
 * Ik kan server-side JSON data fetchen uit een REST API
 1
+Fetch naar Directus in server.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/server.js
 
 * Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
 1
+Filter op uuid in server.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/server.js
 
 * Ik snap wat de async en await keywords doen in JavaScript code
 2
+Async await in reactie.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/public/styles/scripts/reactie.js
 
 * Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
 2
 
 * Ik kan met een client-side fetch een werkend formulier verrijken
 1
+Fetch in reactie.js:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/public/styles/scripts/reactie.js
 
 * Ik kan multi-page en single-page view transitions inzetten en aanpassen
 0
 
 * Ik kan verschillende manieren van responsive images uitleggen en toepassen
 1
+Picture element in nieuws.liquid:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/views/nieuws.liquid
 
 * Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
 1
 
 * Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
 1
+reactie.js met event.preventDefault en fetch:
+https://github.com/Jadonfdnd/user-experience-enhanced-website/blob/main/public/styles/scripts/reactie.js
 
 * Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
 1
+Nieuwe technieken met oudere browsers (score 1)
+@supports in CSS:
+https://github.com/Jadonfdnd/the-web-is-for-everyone-interactive-functionality/blob/main/public/styles/genomineerden.css
 
 * Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
 2
