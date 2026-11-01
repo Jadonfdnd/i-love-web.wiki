@@ -15,4 +15,5 @@ _Een mentordag gemist in sprint 14_
 - Je doet code & design reviews op leertaken en geeft feedback in issues van eerstejaars 8/10
 
 - Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt 4/10
-- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven nvt
+- 
+<img width="3000" height="4000" alt="1000108460" src="https://github.com/user-attachments/assets/ef0943f9-e6e5-4c57-acc5-b74f38bd2db7" />
